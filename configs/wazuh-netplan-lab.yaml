@@ -1,0 +1,7 @@
+# Location on the Wazuh server (VM 101): /etc/netplan/60-lab.yaml
+# Gives the second network card (ens19) a fixed address on the isolated lab network (vmbr1).
+network:
+  version: 2
+  ethernets:
+    ens19:
+      addresses: [10.10.10.10/24]

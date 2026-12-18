@@ -19,7 +19,7 @@ a SIEM detects, and write and tune detections for the gaps.
 Proxmox VE, Wazuh, Sysmon, Kali Linux, Hydra, Atomic Red Team
 
 ## Documentation
-1. Lab setup
+1. [Lab setup](docs/01-setup.md)
 2. Attacks
 3. Detection and response
 4. Lessons learned
